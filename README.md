@@ -1,4 +1,4 @@
-# Actividad 3: Componente Visual con JS - Carrusel Dinámico
+# Actividad 3: Componente Visual con JS - Carrusel.
 
 ### Portada.
 * **Alumna:** Marquez Agustin Briseida.
@@ -51,3 +51,5 @@ new CarruselReutilizable('carrusel-series', fotosSeriesCoreanas);
 ![Evidencia](img/Captura.png)
 
 ### Video de demostración.
+ 
+https://github.com/user-attachments/assets/9f4b470a-1d09-4391-9c07-75ef5f828d57
